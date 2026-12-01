@@ -735,6 +735,10 @@ do
   local servers = {
     -- clangd = {},
     gopls = {},
+    dockerls = {},
+    docker_compose_language_service = {},
+    yamlls = {},
+    jsonls = {},
     ts_ls = {},
     -- pyright = {},
     -- tsc = {},
@@ -835,6 +839,8 @@ do
         vue = true,
         css = true,
         json = true,
+        yaml = true,
+        ['yaml.docker-compose'] = true,
         markdown = true,
         -- lua = true,
         -- python = true,
@@ -859,6 +865,8 @@ do
       vue = { 'prettier' },
       css = { 'prettier' },
       json = { 'prettier' },
+      yaml = { 'prettier' },
+      ['yaml.docker-compose'] = { 'prettier' },
       markdown = { 'prettier' },
       -- rust = { 'rustfmt' },
       -- Conform can also run multiple formatters sequentially
