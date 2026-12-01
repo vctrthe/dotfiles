@@ -11,6 +11,12 @@ vim.keymap.set('n', '\\', '<Cmd>Neotree reveal<CR>', { desc = 'NeoTree reveal', 
 
 require('neo-tree').setup {
   filesystem = {
+    filtered_items = {
+      visible = true,           -- file tersaring tetap tampil (redup) dan bisa dipilih
+      hide_dotfiles = false,
+      hide_gitignored = true,   -- tetap ditandai sebagai gitignored (warna redup)
+      never_show = { '.git', '.DS_Store' },
+    },
     window = {
       mappings = {
         ['\\'] = 'close_window',
