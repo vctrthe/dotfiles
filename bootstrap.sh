@@ -36,6 +36,8 @@ log "5/10 Toolchain, outside pacman (Go tooling, Node, etc.)"
 export PATH="$HOME/go/bin:$PATH"
 go install github.com/go-delve/delve/cmd/dlv@latest
 go install golang.org/x/tools/cmd/goimports@latest
+rustup default stable
+rustup component add rust-analyzer
 eval "$(fnm env --shell bash)"
 fnm install --lts
 fnm default lts-latest

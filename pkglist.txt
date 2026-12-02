@@ -49,6 +49,7 @@ poppler
 qt5-wayland
 qt6-wayland
 ripgrep
+rustup
 slurp
 starship
 stow
