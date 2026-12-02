@@ -46,8 +46,10 @@ pavucontrol
 pipewire
 pipewire-pulse
 poppler
+python-adblock
 qt5-wayland
 qt6-wayland
+qutebrowser
 ripgrep
 rustup
 slurp

@@ -520,7 +520,7 @@ hl.window_rule({
 -- Firefox selalu opaque (tidak ikut transparan saat tidak aktif)
 hl.window_rule({
     name   = "opaque-firefox",
-    match  = { class = "^firefox$" },
+    match  = { class = "^(firefox|org\\.qutebrowser\\.qutebrowser)$" },
     opaque = true,
 })
 
