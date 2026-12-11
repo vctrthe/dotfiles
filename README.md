@@ -37,7 +37,7 @@ git clone https://github.com/<user>/dotfiles ~/dotfiles
 ~/dotfiles/bootstrap.sh
 ```
 
-4. Reboot -> Login to TTY1
+1. Reboot -> Login to TTY1
 
 ## Structure
 
@@ -140,6 +140,27 @@ git clone https://github.com/<user>/dotfiles ~/dotfiles
 | `F5`                    | Start / continue debug           |
 | `F1` / `F2` / `F3`      | Step into / over / out           |
 | `F7`                    | Buka / tutup dap-ui              |
+
+### Neovim (Lazyvim, `Space` = leader)
+
+> Daftar lengkap: tekan `Space` lalu tunggu (menu which-key), atau `Space + S + K`
+> Config lama (kickstart) masih tersedia lewat perintah `nvk`.
+
+| Keybind                                                 | Aksi                                    |
+| ------------------------------------------------------- | --------------------------------------- |
+| `Space + E`                                             | Explorer                                |
+| `Space + Space` / `Space + F + F`                       | Cari file                               |
+| `Space + /`                                             | Grep text di project                    |
+| `Space + ,`                                             | Daftar buffer                           |
+| `Shift + H` / `Shift + L`                               | Buffer sebelum/sesudah                  |
+| `Space + B + D`                                         | Tutup buffer                            |
+| `Alt + H` / `Alt + I` (di picker)                       | Tampilkan file tersembunyi / gitignored |
+| `Space + G + D` / `Space + G + R` / `Space + Shift + K` | Definition / references / dokumentasi   |
+| `Tab`                                                   | Terima saran completion                 |
+| `Ctrl + /`                                              | Terminal                                |
+| `Space + G + G`                                         | lazygit                                 |
+| `Space + D + B` / `F5`                                  | Breakpoint / start debug                |
+| `Ctrl + H/J/K/L`                                        | Pindah fokus antar window               |
 
 ### Shell (zsh)
 

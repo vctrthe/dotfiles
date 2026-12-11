@@ -99,4 +99,4 @@ gsettings set org.gnome.desktop.interface cursor-size  24
 
 log "Done."
 echo "Reboot, then login in TTY1: Hyprland start automatically."
-echo "Open nvim once, to install plugins (vim.pack will ask for confirmation)."
+echo "Open nvim once: lazy.nvim installs LazyVim plugins automatically."
